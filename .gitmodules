@@ -4,7 +4,7 @@
 	branch = p8b
 [submodule "InfiniTime"]
 	path = InfiniTime
-	url = https://github.com/StarGate01/InfiniTime.git
+	url = https://github.com/vlad1234999/InfiniTime.git
 	branch = p8b
 [submodule "wasp-os"]
 	path = wasp-os
